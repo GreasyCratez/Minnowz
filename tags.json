@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "minnowz",
+  "kind": "effect",
+  "style": "granular",
+  "family": "Delay",
+  "tags": ["granular", "looper", "ambient", "arpeggiator", "pedal-style", "circuit-bent"],
+  "clap": [
+    "audio-effect",
+    "delay",
+    "stereo"
+  ],
+  "vst3": "Fx|Delay"
+}

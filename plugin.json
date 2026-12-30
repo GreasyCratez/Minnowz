@@ -1,0 +1,47 @@
+{
+  "name": "Minnowz",
+  "manufacturer": "GreasyCratez",
+  "version": "0.1.0",
+  "sdk-version": "1.2",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "Minn",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "MINNOWZ",
+  "knobs": [
+    {
+      "parameter": 3,
+      "label": "Length"
+    },
+    {
+      "parameter": 2,
+      "label": "Voices"
+    },
+    {
+      "parameter": 12,
+      "label": "Mix"
+    }
+  ],
+  "shiftKnobs": [
+    {
+      "parameter": 5,
+      "label": "Decay"
+    },
+    {
+      "parameter": 6,
+      "label": "Octaves"
+    },
+    {
+      "parameter": 9,
+      "label": "Refresh"
+    }
+  ],
+  "file32": "VST/minnowz-arm32.so",
+  "file64": "VST/minnowz-arm64.so",
+  "description": "Echo that answers with your own notes",
+  "author": "GreasyCratez",
+  "url": "https://greasy.wtf",
+  "license": "MIT"
+}
